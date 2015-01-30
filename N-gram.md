@@ -1,0 +1,9 @@
+An N-gram is a consecutive sequence of N items from a piece of text. The items could be words, characters, etc. Here in this project, character N-gram is used. In another word, character N-gram is composed of N consecutive characters. For example, the text `Once upon a time` would be composed of the following N-grams:
+
+- bi-grams: On, nc, ce, e_, _u, up, ...
+- tri-grams: Onc, nce, ce_, e_u, _up, upo, ...
+- quad-grams: Once, nce_, ce_u, e_up, _upo, ...
+
+If not specified, N-gram in the following text of this report refers to character N-gram.
+
+A string with length k will have k-(N-1) N-grams. For example, the text "Once upon a time" has the length of 16 including the spaces. So this piece of text has 15 bi-grams, 14 tri-grams, and 13 quad-grams.
