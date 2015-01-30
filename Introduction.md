@@ -10,3 +10,7 @@ The project also performs tests on different values of N in character N-gram mod
 The data used in this project is from Sentiment Polarity Dataset [2], which is used widely in sentiment-analysis experiments. The dataset contains 1000 positive and 1000 negative processed reviews. The lengths of the reviews are moderate, which make the dataset suitable for classification.
 
 Apart from out-of-place N-gram model, this project also implements a Naive Bayes N-gram model for performance comparison. This Naive Bayes model uses the frequency list data directly without feature selection, or other optimization methods. Hence, it will have a relatively low accuracy rate. But it's adequate for the performance comparison.
+
+[1] Cavnar, W. B., & Trenkle, J. M., (1994), N-gram-based text categorization. Ann Arbor MI.
+
+[2] Bo Pang and Lillian Lee, (2004), A Sentimental Education: Sentiment Analysis Using Subjectivity Summarization Based on Minimum Cuts, Proceedings of the ACL
